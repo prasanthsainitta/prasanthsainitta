@@ -1,4 +1,4 @@
-# ⚡ Sai P | Software Engineer, ML & Gen AI
+# ⚡ Sai N | Software Engineer, ML & Gen AI
 
 ### 🧠 GenAI • RAG Systems • Agentic AI • MLOps • Distributed Data Platforms
 
