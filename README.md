@@ -164,15 +164,14 @@ DevOps: Docker, Kubernetes, CI/CD
 * Azure AI Engineer Associate
 * AWS Developer Associate
 * AWS Generative AI Engineer
-* Snowflake SnowPro Core
-* dbt Certified Developer
+* Google Cloud ML Engineer
 
 ---
 
 ## 📫 Connect
 
 <p align="center">
-<a href="mailto:Saiprasanth533@gmail.com">
+<a href="mailto:Sai.ny0922@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
 </a>
 <a href="https://linkedin.com">
